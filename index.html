@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特許調査チームのつくり方｜ダウンロード</title>
+<meta name="author" content="有限会社アートソウル　上村桂右">
+<meta name="description" content="Claude Code で特許調査の手伝いを作るガイドと、書き込んで使う要件定義書を、ダウンロードして自分のパソコンで使うためのページです。">
+<style>
+:root{--g:#228B48;--gd:#1A6D39;--deep:#0F4A28;--pale:#E8F5EC;--tx:#333;--sub:#555;--bd:#dfe7e1;--sun:#F2B63C;--sunp:#FFF6D9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--tx);background:#fff;font:18px/1.7 'Noto Sans JP','Yu Gothic','Hiragino Sans','Meiryo',sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+section{padding:52px 0}
+.alt{background:#f7faf8}
+h1{font-size:36px;line-height:1.4;margin:0 0 18px;color:var(--deep)}
+h2{font-size:27px;line-height:1.5;margin:0 0 24px;color:var(--deep)}
+h2::after{content:"";display:block;width:52px;height:5px;border-radius:3px;background:var(--g);margin-top:10px}
+h3{font-size:20px;line-height:1.5;margin:0 0 6px;color:var(--deep)}
+p{margin:0 0 16px}
+.hero{background:linear-gradient(180deg,var(--pale),#fff);padding:32px 0 36px}
+.top{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center}
+.top img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--bd)}
+.top dl{margin:0}
+.top dt{font-weight:700;color:var(--gd)}
+.top dd{margin:0 0 14px}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:20px 0 22px;padding:0}
+.flow li{position:relative;background:#fff;border:2px solid var(--bd);border-radius:14px;padding:14px;font-size:16px;line-height:1.6;color:var(--sub)}
+.flow li b{display:block;font-size:18px;color:var(--deep)}
+.flow li:not(:last-child)::after{content:"→";position:absolute;right:-26px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:700;color:var(--g)}
+.flow .now{border-color:var(--g);background:var(--pale)}
+.where{display:inline-block;font-size:14px;font-weight:700;color:var(--gd);margin-bottom:2px}
+.yoten{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 0}
+.yoten div{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:13px 16px;font-size:16px;line-height:1.6}
+.yoten dt{font-weight:700;color:var(--gd)}
+.yoten dd{margin:0 0 6px}
+.yoten a{color:var(--gd)}
+.go{text-align:center}
+.btn{display:inline-block;background:var(--g);color:#fff;font-weight:700;font-size:21px;text-decoration:none;padding:15px 38px;border-radius:999px}
+.btn:hover{background:var(--gd)}
+.btn:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.go small{display:block;margin-top:8px;font-size:16px;color:var(--sub)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--bd);border-top:5px solid var(--g);border-radius:14px;padding:20px}
+.card p{margin:0;font-size:17px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--bd);padding:13px 15px;text-align:left;vertical-align:top;font-size:17px}
+thead th{background:var(--pale);color:var(--deep)}
+tbody th{width:36%;color:var(--deep)}
+ul.ck{list-style:none;margin:0 0 22px;padding:0}
+ul.ck li{position:relative;padding-left:32px;margin-bottom:12px}
+ul.ck li::before{content:"✓";position:absolute;left:4px;font-weight:700;color:var(--g)}
+.care{background:var(--sunp);border-left:6px solid var(--sun);border-radius:10px;padding:18px 22px}
+.care p:last-child{margin:0}
+.top dd a{color:var(--gd)}
+details{margin-top:8px;font-size:16px}
+summary{cursor:pointer;color:var(--gd);font-weight:700}
+code{font-family:Consolas,Menlo,monospace;font-size:15px;overflow-wrap:anywhere}
+.care ol{margin:0;padding-left:26px}
+.care a,ul.ck a,.go a:not(.btn){color:var(--gd)}
+.go details{max-width:640px;margin:10px auto 0;text-align:left}
+ul.ck details ul{padding-left:22px;overflow-wrap:anywhere}
+ul.ck details li{padding-left:0;margin-bottom:2px}
+ul.ck details li::before{content:none}
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 22px;padding:0;list-style:none;counter-reset:n}
+.six li{counter-increment:n;border:1px solid var(--bd);border-top:5px solid var(--g);border-radius:14px;padding:16px;font-size:16.5px;line-height:1.6;background:#fff}
+.six li::before{content:"ステップ" counter(n);display:block;font-size:14px;font-weight:700;color:var(--gd)}
+.six b{display:block;color:var(--deep);font-size:18px}
+.six li:last-child{border-top-color:var(--sun);background:var(--sunp)}
+.sp{display:none}
+.copyurl{font:inherit;font-size:16px;font-weight:700;color:var(--gd);background:#fff;border:2px solid var(--g);border-radius:999px;padding:8px 20px;margin:8px 0;cursor:pointer}
+.care ul{margin:0 0 14px;padding-left:24px}
+.note{font-size:16px;color:var(--sub)}
+.note li{margin-bottom:8px}
+footer{border-top:1px solid var(--bd);padding:22px 0;font-size:16px;color:var(--sub)}
+.back-to-top{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border:0;border-radius:50%;background:rgba(15,74,40,.88);color:#fff;font-size:21px;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .3s}
+.back-to-top.visible{opacity:1;visibility:visible}
+@media(max-width:780px){
+ .top,.cards{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr}
+ .flow li:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-31px;transform:translateX(50%)}
+ h1{font-size:29px} h2{font-size:24px} section{padding:40px 0}
+ .btn{font-size:19px;padding:15px 26px}
+ table,tbody,tr,tbody th,td{display:block;width:100%}
+ .six,.yoten{grid-template-columns:1fr}
+ .top img{display:none}
+ .hero .wrap{display:flex;flex-direction:column}
+ .hero .flow{order:2;margin-top:28px}
+ .yoten{gap:10px;margin-bottom:18px}
+ .sp{display:block;font-size:16px}
+ .rei td:nth-child(1)::before{content:"請求項："}.rei td:nth-child(2)::before{content:"構成要件："}.rei td:nth-child(3)::before{content:"本文："}.rei td:nth-child(4)::before{content:"頁と段落："}.rei td:nth-child(5)::before{content:"要確認："}
+ .rei td{border-bottom:0;padding:6px 14px}.rei tr{border-bottom:1px solid var(--bd)}
+ thead{display:none} tr{margin-bottom:14px} tbody th{background:var(--pale);border-bottom:0}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>特許調査チームの<br>つくり方</h1>
+        <dl>
+          <dt>目的</dt>
+          <dd>公報を読む・整理する・期限を記録する仕事を、AI（Claude Code）に手伝ってもらう形を、自分で作れるようになるためのガイドです。</dd>
+        </dl>
+      </div>
+      <img src="g1.jpg" width="1400" height="788" alt="書類の山を1人で抱えていた人が、読む・照らし合わせる・記録する係に仕事を分けている絵">
+    </div>
+    <dl class="yoten">
+      <div><dt>できること</dt><dd>渡した公報の整理、原本との突き合わせ、期限の記録の手伝い</dd><dt>しないこと</dt><dd>特許を検索して集めること、侵害や有効性の判断</dd></div>
+      <div><dt>向いている人</dt><dd>会社で特許の調査や管理をしていて、Claude Code を使える人に向けたガイドです。会社で使う前提で書いています。</dd></div>
+      <div><dt>前提</dt><dd>ファイルはご自分のパソコンに置いて作業します。AI に読ませた内容は AI の会社へ、ステップ6の台帳とメールは Google へ送られます。有料の契約が要ります（<a href="#need">くわしく</a>）。</dd></div>
+    </dl>
+    <ol class="flow">
+      <li class="now"><span class="where">いまここ</span><b>受け取る</b>下のボタンで ZIP をダウンロード。ふつうは「ダウンロード」フォルダに入ります</li>
+      <li><span class="where">自分のパソコン</span><b>広げる</b>ZIP を右クリックして「すべて展開」（Mac はダブルクリック）</li>
+      <li><span class="where">自分のパソコン</span><b>読む</b>広げた中の「特許調査チームのつくり方」フォルダを開き、「特許調査チームのつくり方_はじめてガイド」をダブルクリック</li>
+      <li><span class="where">自分のパソコン</span><b>作る</b>ステップ1〜5で、公報を整理する形を作る。ステップ6（期限の通知）は必要な人だけ</li>
+    </ol>
+    <div class="go">
+      <p class="sp">スマホでは広げにくいので、パソコンで受け取ってください。<br><button class="copyurl" type="button">このページのアドレスをコピー</button><br>自分あてに送って、パソコンで開けます。</p>
+      <a class="btn" href="patent-team-guide.zip" download>⬇ ガイド一式をダウンロード</a>
+      <small>ZIP・約1.9MB・2026年12月30日版／ガイド一式は無料／登録もパスワードも要りません<br>会社のパソコンでは、ZIP を受け取ってよいかを、先に会社の決まりで確かめてください</small>
+      <details><summary>開くときに、注意の画面が出たら</summary>インターネットから受け取ったファイルには、注意が出ることがあります。会社のパソコンでは自分で進めず、情報システムの担当に、このページと下の<a href="#anzen">「安全について」</a>を見せてください。</details>
+      <details><summary>どのファイルを開くか分からないとき・絵が出ないとき</summary>広げずに ZIP の中から開くと、挿絵ともくじが出ないことがあります。先に広げてください。<br>お使いのパソコンでは、名前の最後の「.html」が見えないことがあります。フォルダの絵ではなく、ブラウザの絵が付いたほうです。</details>
+    </div>
+  </div>
+</header>
+
+<section id="mono">
+  <div class="wrap">
+    <h2>6つのステップで、作る物</h2>
+    <ol class="six">
+      <li><b>材料</b>練習に使う公開済みの公報を、1件そろえる</li>
+      <li><b>整理の表</b>1つのAIに、1件を読ませて表にする</li>
+      <li><b>手順書（スキル）</b>うまくいった読み方を、くり返せる形にする</li>
+      <li><b>突き合わせ担当（エージェント）</b>別のAIに、原本と照らしてもらう</li>
+      <li><b>くらべた結果</b>1つのAIだけの形と、分けた形をくらべ、手作業より良いかも確かめる</li>
+      <li><b>期限の台帳と通知</b><span>必要な人だけ。会社の許可が要るので、別の日で大丈夫です</span></li>
+    </ol>
+    <p>一度に全部やらなくて大丈夫です。まずステップ2まで。練習用の公報で作り、本当の仕事で使うのは、会社と弁理士に確かめてからにします。</p>
+    <h3>ステップ2でできる表の例（作り話の請求項です）</h3>
+    <table class="rei">
+      <thead><tr><th scope="col">請求項</th><th scope="col">構成要件</th><th scope="col">本文</th><th scope="col">頁と段落</th><th scope="col">要確認</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>A</td><td>飲み物を入れる容器本体と、</td><td>2頁【0010】</td><td></td></tr>
+        <tr><td>1</td><td>B</td><td>前記容器本体の口をふさぐふたと、</td><td>2頁【0011】</td><td></td></tr>
+        <tr><td>1</td><td>C</td><td>前記ふたに付いた折りたたみ式の飲み口と、を備えるカップ。</td><td>3頁【0014】</td><td>図3の説明と言葉がちがう</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="alt" id="need">
+  <div class="wrap">
+    <h2>始める前に、要る物</h2>
+    <ul class="ck">
+      <li><strong>読むだけなら</strong>、パソコンとブラウザだけで大丈夫です。</li>
+      <li><strong>作業には、Claude Code が要ります。</strong>会社の仕事で使うなら、会社が契約した Claude Code（Team・Enterprise など）を使ってください。個人向けの契約（Pro・Max など）は、設定によって、入れた内容が学習に使われます。開発者向けの Console は、使った分だけ料金がかかるので、先に支払いの上限を決めておきます。claude.ai の無料プランでは使えません（2026年12月時点）。</li>
+      <li><strong>会社の許可を先に。</strong>Claude Code を会社のパソコンに入れてよいか、業務で使ってよいかを、先に情報システムの担当に確かめてください。</li>
+      <li><strong>Claude Code がまだの方は</strong>、<a href="https://code.claude.com/docs/ja/desktop-quickstart" target="_blank" rel="noopener">公式の始め方</a>を見て、情報システムの担当と一緒に入れてください。料金と使える量は<a href="https://code.claude.com/docs/ja/costs" target="_blank" rel="noopener">公式の説明</a>にあります。</li>
+      <li>ステップ6（期限の台帳と通知）も作る人だけ、会社の Google アカウントを使います。</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>なぜ、ダウンロードして使うのか</h2>
+    <div class="cards">
+      <div class="card"><h3>書いた内容を、こちらが受け取らないため</h3><p>特許の調査では、「何を調べているか」も大事な情報です。このページには入力欄を置いていません。書き込んだ物は、作成者には届きません。</p></div>
+      <div class="card"><h3>AI に読ませるファイルが要るため</h3><p>要件定義書は、ステップ1で、ご自分のパソコンの作業フォルダにコピーして使います。</p></div>
+      <div class="card"><h3>自分の仕事に合わせて直せるため</h3><p>手元のファイルなので、会社の決まりや仕事の進め方に合わせて書きかえられます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>入っている物</h2>
+    <table>
+      <thead><tr><th scope="col">ファイル</th><th scope="col">何に使うか</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">はじめてガイド（HTML）</th><td>ブラウザで読む本体。考え方と、作る順番の6ステップ</td></tr>
+        <tr><th scope="row">要件定義書（md）</th><td>AI に読ませる文書。「_assets」と付いたフォルダの中にあります。ステップ1で作業フォルダにコピーします。メモ帳でも開けます</td></tr>
+        <tr><th scope="row">挿絵（jpg 5枚）</th><td>ガイドの中に出る絵</td></tr>
+        <tr><th scope="row">画面の部品（js 2個）</th><td>もくじと、ページを画像で保存する機能を動かす物。開かなくて大丈夫です</td></tr>
+        <tr><th scope="row">はじめにお読みください（txt）</th><td>始め方と、中身の説明のメモ</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="anzen">
+  <div class="wrap">
+    <h2>安全について</h2>
+    <ul class="ck">
+      <li>パソコンに組み込むプログラム（.exe など）は入っていません。動く部品は、.js が2個と、ガイドの HTML の中に書いた分です。どれも文字で書かれていて、メモ帳で中を確かめられます。</li>
+      <li>ガイドは、作成者にも、ほかの会社にも通信しません。インターネットを切っても読めます（外のページへのリンクを押したときだけ、そのページが開きます）。</li>
+      <li>ガイドのチェックの印と、もくじの開き方は、お使いのブラウザの中にだけ残ります。</li>
+      <li>配っている ZIP を、2026年12月30日に Microsoft Defender で検査し、問題は見つかりませんでした。安全を保証するものではないので、会社の決まりに沿って確かめてください。
+        <details><summary>情報システムの担当の方へ（ファイルの確認用の番号と、中身の一覧）</summary>
+          <p>patent-team-guide.zip の SHA-256：<br><code>c3d7c3fd361481a920afecfe5dc0dce4e8a342b999317bbb9292801227a7e474</code></p>
+          <p>PowerShell で <code>Get-FileHash .\patent-team-guide.zip</code> を実行し、同じ番号が出れば、このページで配っている物と同じファイルです。安全を証明する番号ではありません。</p>
+          <p>検査したときの定義ファイルの版：<code>1.469.20.0</code></p>
+          <p>中身（10個）：</p><ul><li>特許調査チームのつくり方_はじめてガイド.html</li><li>_hajimete/site.js</li><li>特許調査チームのつくり方_はじめてガイド_assets/_png.js</li><li>特許調査チームのつくり方_はじめてガイド_assets/g1.jpg</li><li>特許調査チームのつくり方_はじめてガイド_assets/g2.jpg</li><li>特許調査チームのつくり方_はじめてガイド_assets/g3.jpg</li><li>特許調査チームのつくり方_はじめてガイド_assets/g4.jpg</li><li>特許調査チームのつくり方_はじめてガイド_assets/g5.jpg</li><li>特許調査チームのつくり方_はじめてガイド_assets/特許調査チーム_要件定義書_公開版.md</li><li>はじめにお読みください.txt</li></ul></details></li>
+    </ul>
+    <div class="care" style="margin-bottom:22px">
+      <h3>Claude Code は、ファイルの書きかえができます</h3>
+      <p>Claude Code は、許可すると、パソコンの中のファイルの書きかえやコマンドの実行ができます。いまの版では、1つずつ聞かずに進む形（Auto）で始まることがあります。開くたびに、いまの形を見てください。</p>
+      <ol>
+        <li>専用の作業フォルダを作って開きます。仕事の書類が入ったフォルダでは開きません。</li>
+        <li>1つずつ確認しながら進む形（Manual）で使います。許可を聞かれたら、中身を読んでから答えます。（<a href="https://code.claude.com/docs/ja/permission-modes" target="_blank" rel="noopener">公式の説明</a>）</li>
+        <li>要件定義書は AI への指示になる文書です。読ませる前に、自分で一度目を通します。</li>
+      </ol>
+    </div>
+    <div class="care">
+      <h3>AI に入れた内容は、AI のサービスへ送られます</h3>
+      <p>ご自分のパソコンで作業しても、AI に読ませた内容は、使う AI の会社へ送られます。学習に使われるか、どれだけ保存されるかは、契約と設定でちがいます（<a href="https://code.claude.com/docs/ja/data-usage" target="_blank" rel="noopener">公式の説明</a>）。次の物は、弁理士と会社の決まりで確かめるまで入れないでください。</p>
+      <ul>
+        <li>まだ公開されていない出願や発明</li>
+        <li>自社製品の仕様や、開発中の情報</li>
+        <li>どの特許を調べているか</li>
+      </ul>
+      <p>取引先などから預かった情報は、相手の了解と秘密保持契約も確かめるまで入れません。自社や預かった案件の通知書・事務所の報告書は、公開済みでも読ませません（理由は、ガイドの「守ってほしい4つの約束」にあります）。練習は、いま調べている相手とは関係のない、公開済みの公報1件で行います。</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>使ってよい範囲と、ご注意</h2>
+    <ul class="note">
+      <li>ご自分の仕事と社内での利用・書きかえ・共有は自由です。ガイドと要件定義書（書きかえた物も含みます）の、社外への再配布と販売はご遠慮ください。このガイドを見て自分で作った表・スキル・エージェント・台帳は、社外に渡してもかまいません（渡してよい中身かは、先に会社の決まりで確かめてください）。配布ページのアドレスを知らせるのは自由です。書きかえた物を共有するときは、作成者が確かめた物ではないことを書き添えてください。</li>
+      <li>このガイドと要件定義書は、<strong>弁理士の監修は受けていません</strong>。一般的な考え方の例で、法的な判断・助言・保証を含みません。</li>
+      <li>特許の侵害・有効性・権利範囲・期限の判断は、弁理士に確かめてください。</li>
+      <li>2026年12月30日版です。直した版は、このページで差しかえます。Anthropic 社の公式資料ではありません。</li>
+      <li>このページを置いているサービスには、閲覧の一般的な記録（日時や接続元など）が残ることがあります。</li>
+      <li>挿絵は、AIで描いたものです。</li>
+    </ul>
+  </div>
+</section>
+
+<footer><div class="wrap">発信：<b>有限会社アートソウル　上村桂右</b>　© 2026 有限会社アートソウル<br>問い合わせ先：<a href="mailto:uemura@artsoul.jp">uemura@artsoul.jp</a></div></footer>
+<button class="back-to-top" type="button" aria-label="トップへ戻る" title="トップへ戻る">↑</button>
+<script>(function(){var b=document.querySelector('.back-to-top');b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});window.addEventListener('scroll',function(){b.classList.toggle('visible',window.scrollY>400);});
+var c=document.querySelector('.copyurl');c.addEventListener('click',function(){function done(ok){c.textContent=ok?'コピーしました':'コピーできません。上のアドレスの欄から写してください';}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(location.href).then(function(){done(true);},function(){done(false);});}else{done(false);}});})();</script>
+</body>
+</html>
